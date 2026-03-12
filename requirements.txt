@@ -1,0 +1,9 @@
+uagents
+uagents-core
+requests
+python-dotenv
+pydantic
+langchain-core
+langchain-community
+langchain-tavily
+tavily-python
